@@ -1,0 +1,16 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+.conda/
+
+# Generated outputs
+output/
+
+# OS files
+.DS_Store
+Thumbs.db

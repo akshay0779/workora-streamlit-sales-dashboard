@@ -1,0 +1,12 @@
+name: streamlit-sales-env
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - streamlit>=1.35
+      - altair>=5.0
+      - pandas>=2.2
+      - numpy>=1.26
